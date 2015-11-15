@@ -1,19 +1,3 @@
-Welcome to the hex wiki!
-All references 
-`sfsdf`
-sdf
-sd
-f
-s
-df
-sdfsdf
+### References
+***
 
-sdf
-### sd
-### f
-
-xcv
-* *asdasd
-* *asd
-* *asd
-* *asd
